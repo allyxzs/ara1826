@@ -1,0 +1,42 @@
+{
+  "hike_hours": 5.5,
+  "buffer_min": 45,
+  "options": [
+    {
+      "name": "Shuttle do Parque",
+      "mode": "shuttle",
+      "distance_km": 38,
+      "travel_min": 55,
+      "depart_min": 390,
+      "last_return_min": 1020,
+      "cost": 40
+    },
+    {
+      "name": "Ônibus Rural",
+      "mode": "bus",
+      "distance_km": 44,
+      "travel_min": 80,
+      "depart_min": 420,
+      "last_return_min": 960,
+      "cost": 18
+    },
+    {
+      "name": "Carro Alugado",
+      "mode": "car",
+      "distance_km": 36,
+      "travel_min": 45,
+      "depart_min": 360,
+      "last_return_min": 1200,
+      "cost": 150
+    },
+    {
+      "name": "Táxi Local",
+      "mode": "taxi",
+      "distance_km": 36,
+      "travel_min": 50,
+      "depart_min": 480,
+      "last_return_min": 900,
+      "cost": 110
+    }
+  ]
+}
